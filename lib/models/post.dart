@@ -1,0 +1,31 @@
+class Post {
+  final int? id;
+  final int userId;
+  final String title;
+  final String body;
+
+  Post({
+    this.id,
+    required this.userId,
+    required this.title,
+    required this.body,
+  });
+
+  factory Post.fromJson(Map<String, dynamic> json) {
+    return Post(
+      id: json['id'] as int?,
+      userId: (json['userId'] ?? 1) as int,
+      title: (json['title'] ?? '') as String,
+      body: (json['body'] ?? '') as String,
+    );
+  }
+
+  Map<String, dynamic> toJson() {
+    return {
+      if (id != null) 'id': id,
+      'userId': userId,
+      'title': title,
+      'body': body,
+    };
+  }
+}
