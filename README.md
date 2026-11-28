@@ -58,16 +58,16 @@ lib/
 
 
 ### 1. Home Screen (Daftar Pengumuman)
-![Home Screen](c:\Users\resth\AppData\Local\Packages\MicrosoftWindows.Client.Core_cw5n1h2txyewy\TempState\ScreenClip\{DF35EE67-86CB-4B8A-A978-FAEDFC6F4934}.png)
+![Home Screen](C:\Users\resth\project\ppm_sesi2\ppm6\ppm_sesi6\screenshots\home.png)
 
 ### 2. Detail Screen (Detail Pengumuman & Komentar)
-![Detail Screen](c:\Users\resth\AppData\Local\Packages\MicrosoftWindows.Client.Core_cw5n1h2txyewy\TempState\ScreenClip\{861EA707-A184-4A36-B075-5DC4EF90CBA9}.png)
+![Detail Screen](C:\Users\resth\project\ppm_sesi2\ppm6\ppm_sesi6\screenshots\detail&komentar.png)
 
 ### 3. Add Post Screen (Form Tambah Pengumuman)
-![Add Post Screen](c:\Users\resth\AppData\Local\Packages\MicrosoftWindows.Client.Core_cw5n1h2txyewy\TempState\ScreenClip\{7A088F38-EFCE-4465-8B8B-9BDEC13FD55F}.png)
+![Add Post Screen](C:\Users\resth\project\ppm_sesi2\ppm6\ppm_sesi6\screenshots\tambah pengumuman.png)
 
 ### 4. Notifikasi SnackBar Setelah Pengumuman Berhasil Dibuat
-![SnackBar Berhasil](c:\Users\resth\AppData\Local\Packages\MicrosoftWindows.Client.Core_cw5n1h2txyewy\TempState\ScreenClip\{FA42D058-4AF9-4076-A5C8-C7C73DEFB8A5}.png)
+![SnackBar Berhasil](C:\Users\resth\project\ppm_sesi2\ppm6\ppm_sesi6\screenshots\snackbar pengumuman dibuat.png)
 
 ### 5. Tampilan Error Saat Koneksi Internet Mati & Tombol Coba Lagi
-![Error Koneksi](c:\Users\resth\AppData\Local\Packages\MicrosoftWindows.Client.Core_cw5n1h2txyewy\TempState\ScreenClip\{8C00968A-7800-46AF-B578-C797AB11B361}.png)
+![Error Koneksi](C:\Users\resth\project\ppm_sesi2\ppm6\ppm_sesi6\screenshots\internet mati.png)
