@@ -38,10 +38,10 @@ lib/
 ![Home Screen](screenshots/home.png)
 
 ### 2. Detail Screen (Detail Pengumuman & Komentar)
-![Detail Screen](screenshots/detail-komentar.png)
+![Detail Screen](screenshots/detail&komentar.png)
 
 ### 3. Add Post Screen (Form Tambah Pengumuman)
-![Add Post Screen](screenshots/tambahPengumuman.png)
+![Add Post Screen](screenshots/tambahpengumuman.png)
 
 ### 4. Notifikasi SnackBar Setelah Pengumuman Berhasil Dibuat
 ![SnackBar Berhasil](screenshots/snackbarPengumumanDibuat.png)
