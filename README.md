@@ -32,42 +32,19 @@ lib/
 └── main.dart
 ```
 
----
-
-## Cara Menjalankan Aplikasi
-
-1. Clone repository ini:
-   ```bash
-   git clone <URL_REPOSITORY_GITHUB_ANDA>
-   cd <NAMA_FOLDER_PROJECT>
-   ```
-2. Pasang seluruh dependensi:
-   ```bash
-   flutter pub get
-   ```
-3. Jalankan aplikasi di emulator, perangkat fisik, atau browser:
-   ```bash
-   flutter run
-   ```
-
----
-
 ## Screenshot Aplikasi
 
-> **Catatan:** Letakkan file gambar hasil tangkapan layar aplikasi ke dalam folder `screenshots/` di root repository sesuai nama file di bawah ini agar gambar tampil di GitHub.
-
-
 ### 1. Home Screen (Daftar Pengumuman)
-![Home Screen](C:\Users\resth\project\ppm_sesi2\ppm6\ppm_sesi6\screenshots\home.png)
+![Home Screen](screenshots\home.png)
 
 ### 2. Detail Screen (Detail Pengumuman & Komentar)
-![Detail Screen](C:\Users\resth\project\ppm_sesi2\ppm6\ppm_sesi6\screenshots\detail&komentar.png)
+![Detail Screen](screenshots\detail&komentar.png)
 
 ### 3. Add Post Screen (Form Tambah Pengumuman)
-![Add Post Screen](C:\Users\resth\project\ppm_sesi2\ppm6\ppm_sesi6\screenshots\tambah pengumuman.png)
+![Add Post Screen](screenshots\tambahPengumuman.png)
 
 ### 4. Notifikasi SnackBar Setelah Pengumuman Berhasil Dibuat
-![SnackBar Berhasil](C:\Users\resth\project\ppm_sesi2\ppm6\ppm_sesi6\screenshots\snackbar pengumuman dibuat.png)
+![SnackBar Berhasil](screenshots\snackbarPengumumanDibuat.png)
 
 ### 5. Tampilan Error Saat Koneksi Internet Mati & Tombol Coba Lagi
-![Error Koneksi](C:\Users\resth\project\ppm_sesi2\ppm6\ppm_sesi6\screenshots\internet mati.png)
+![Error Koneksi](screenshots\internetMati.png)
