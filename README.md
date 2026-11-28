@@ -35,16 +35,16 @@ lib/
 ## Screenshot Aplikasi
 
 ### 1. Home Screen (Daftar Pengumuman)
-![Home Screen](screenshots\home.png)
+![Home Screen](screenshots/home.png)
 
 ### 2. Detail Screen (Detail Pengumuman & Komentar)
-![Detail Screen](screenshots\detail&komentar.png)
+![Detail Screen](screenshots/detail-komentar.png)
 
 ### 3. Add Post Screen (Form Tambah Pengumuman)
-![Add Post Screen](screenshots\tambahPengumuman.png)
+![Add Post Screen](screenshots/tambahPengumuman.png)
 
 ### 4. Notifikasi SnackBar Setelah Pengumuman Berhasil Dibuat
-![SnackBar Berhasil](screenshots\snackbarPengumumanDibuat.png)
+![SnackBar Berhasil](screenshots/snackbarPengumumanDibuat.png)
 
 ### 5. Tampilan Error Saat Koneksi Internet Mati & Tombol Coba Lagi
-![Error Koneksi](screenshots\internetMati.png)
+![Error Koneksi](screenshots/internetMati.png)
